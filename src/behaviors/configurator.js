@@ -22,7 +22,7 @@ const INSULATION = 'Термоизоляция (пенополиуретан 100
 
 const RULES = {
   sections: (s) => {
-    if (s.purpose === 'Техническая вода') return ['1']
+    if (s.purpose === 'Тёмные нефтепродукты' || s.purpose === 'Техническая вода') return ['1']
     // Три секции от 20 м³, четыре от 28 м³
     return ['1', '2', ...(s.volume >= 20 ? ['3'] : []), ...(s.volume >= 28 ? ['4'] : [])]
   },
@@ -53,10 +53,9 @@ const PURPOSE_PREFIX = {
 function codeOf(cfg, s) {
   if (cfg.id === 'trailer') {
     const prefix = PURPOSE_PREFIX[s.purpose] ?? cfg.prefix
-    const shape = s.shape === 'Круг' ? 'К' : ''
     const insulation = s.extras.includes(INSULATION) ? 'Т' : ''
     const suspension = s.suspension === 'Рессорная' ? 'Р' : 'П'
-    return `${prefix}-${s.volume}/${s.sections}${insulation}${shape}-${suspension}${s.axles}-${s.maker}-${s.ssu}`.toUpperCase()
+    return `${prefix}-${s.volume}/${s.sections}${insulation}-${suspension}${s.axles}-${s.maker}-${s.ssu}`.toUpperCase()
   }
   return `${cfg.prefix}-${s.volume}/${s.sections}`.toUpperCase()
 }
@@ -67,8 +66,6 @@ function summaryOf(cfg, s) {
   rows.push(['Объём цистерны', `${s.volume} м³`], ['Количество секций', s.sections])
   if (cfg.id === 'trailer') {
     rows.push(
-      ['Форма цистерны', s.shape.toLowerCase()],
-      ['Конструкция', s.frame.toLowerCase()],
       ['Материал', `сталь 09Г2С, ${s.wall}`],
       ['Количество осей', s.axles],
       ['Производитель осей', s.maker],
@@ -327,7 +324,7 @@ export function initConfigurator(root) {
         }
         changed(step.key)
       })
-      label.append(input, el('span', 'opt__text', option))
+      label.append(input, el('span', 'opt__text', step.unit ? `${option} ${step.unit}` : option))
       group.append(label)
       options.set(option, { label, input })
     }

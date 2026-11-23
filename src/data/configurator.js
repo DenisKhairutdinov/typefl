@@ -21,18 +21,14 @@ export const CONFIGURATORS = [
         type: 'choice',
         options: ['1', '2', '3', '4'],
       },
-      { key: 'shape', title: 'Форма цистерны', type: 'choice', options: ['Круг', 'Чемодан'] },
-      { key: 'frame', title: 'Конструкция', type: 'choice', options: ['Рамная', 'Безрамная'] },
       { key: 'wall', title: 'Толщина стенок цистерны', type: 'choice', options: ['4 мм', '5 мм'] },
       { key: 'axles', title: 'Количество осей', type: 'choice', options: ['2', '3', '4'] },
       { key: 'maker', title: 'Производитель осей', type: 'choice', options: ['BPW', 'PLT'] },
       {
         key: 'ssu',
         title: 'Высота ССУ',
-        type: 'range',
-        min: 1150,
-        max: 1650,
-        step: 50,
+        type: 'choice',
+        options: ['1350', '1500'],
         unit: 'мм',
       },
       {
@@ -64,6 +60,6 @@ export const CONFIGURATORS = [
         ],
       },
     ],
-    defaults: { volume: 16, sections: '1', ssu: 1150, extras: [] },
+    defaults: { volume: 16, sections: '1', extras: [] },
   },
 ]
