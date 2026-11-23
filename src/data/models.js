@@ -26,7 +26,7 @@ const TRAILER_SPECS = [
   ['Объём цистерны', `${volume.min}–${volume.max} м³`],
   ['Оси', step('axles').options.join(' / ')],
   ['Секции', `${step('sections').options[0]}–${step('sections').options.at(-1)}`],
-  ['Форма цистерны', step('shape').options.join(' / ').toLowerCase()],
+  ['Форма цистерны', 'круг / чемодан'],
 ]
 
 /** Фото лежат в public/photos/<модель>: cover.webp и пронумерованные 2.webp, 3.webp и т. д. */
