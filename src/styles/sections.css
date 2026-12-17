@@ -70,11 +70,41 @@
 .products__group {
   display: grid;
   gap: 6px;
-  margin-bottom: clamp(56px, 7vw, 112px);
 }
 
-.products__group:last-child {
-  margin-bottom: 0;
+.products__constructor {
+  --ink: #1a1a18;
+  --white: #fff;
+
+  margin-bottom: clamp(56px, 7vw, 112px);
+  padding-block: clamp(24px, 4vw, 48px);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.products__constructor-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.products__constructor h3 {
+  margin-bottom: 6px;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.products__constructor p {
+  margin: 0;
+}
+
+.stage[hidden],
+.rail__link[hidden] {
+  display: none;
 }
 
 .group {
@@ -937,6 +967,7 @@
 .rows__row dd {
   font-weight: 600;
 }
+
 @media (width >= 992px) {
   .promo {
     grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);

@@ -273,7 +273,7 @@ export function initStageThumbs(root) {
     { rootMargin: '900px 0px' },
   )
 
-  for (const stage of root.querySelectorAll('[data-stage]')) {
+  for (const stage of root.querySelectorAll('[data-stage]:not([hidden])')) {
     preloader.observe(stage)
     const host = stage.querySelector('[data-stage-photo]')?.parentElement
     if (host && stage.querySelectorAll('[data-stage-thumb]').length > 1) {

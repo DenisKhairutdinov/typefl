@@ -5,7 +5,7 @@ import simpleImportSort from 'eslint-plugin-simple-import-sort'
 import globals from 'globals'
 
 export default defineConfig([
-  globalIgnores(['dist', 'tilda/dist', 'node_modules']),
+  globalIgnores(['dist', 'tilda/dist', 'node_modules', '.claude']),
   {
     files: ['**/*.{js,mjs,cjs}'],
     extends: [js.configs.recommended],

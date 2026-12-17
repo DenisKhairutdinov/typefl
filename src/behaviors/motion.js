@@ -102,7 +102,7 @@ function parallaxHero() {
  * дополнительного сглаживания нет: два сглаживания подряд дают запаздывание и рывок в конце.
  */
 function stages() {
-  for (const stage of $$('[data-stage]')) {
+  for (const stage of $$('[data-stage]:not([hidden])')) {
     const frame = stage.querySelector('[data-stage-frame]')
     const photo = stage.querySelector('[data-stage-photo]')
     const panel = stage.querySelector('[data-stage-panel]')
@@ -141,7 +141,7 @@ function rail() {
     end: 'bottom 40%',
     onToggle: (self) => nav.classList.toggle('is-visible', self.isActive),
   })
-  for (const stage of $$('[data-stage]')) {
+  for (const stage of $$('[data-stage]:not([hidden])')) {
     const link = nav.querySelector(`[data-rail="${stage.dataset.modelCard}"]`)
     ScrollTrigger.create({
       trigger: stage,
