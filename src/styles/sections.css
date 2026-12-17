@@ -431,7 +431,6 @@
   text-decoration: none;
   transition:
     background-color 0.3s var(--ease),
-    box-shadow 0.3s var(--ease),
     color 0.3s var(--ease);
 }
 
@@ -444,10 +443,8 @@
   color: var(--white);
 }
 
-/* Текущая модель отмечена акцентной чертой слева: отдельного маркера нет, навигатор узкий */
 .rail__link.is-active {
   background: var(--tint-2);
-  box-shadow: inset 2px 0 0 var(--accent);
   color: var(--white);
 }
 
