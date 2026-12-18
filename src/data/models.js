@@ -1,6 +1,5 @@
 /**
- * Модели с действующего typefl.ru: названия, опции и характеристики карточек
- * перенесены без изменений. Фото лежат в public/photos.
+ * Названия, опции и характеристики моделей каталога. Фото лежат в public/photos.
  */
 import { CONFIGURATORS } from './configurator.js'
 
@@ -16,36 +15,60 @@ const TRUCK_SPECS = (pump, flow, volume, sections) => [
   ['Выработка', flow],
 ]
 
-/** Опции и диапазоны карточек полуприцепов берём из конструктора, чтобы данные не расходились. */
+/** Общие опции полуприцепов берём из конструктора. */
 const CONFIG = CONFIGURATORS.find((c) => c.id === 'trailer')
 const step = (key) => CONFIG.steps.find((x) => x.key === key)
 const EXTRAS = step('extras').options
 
-const volume = step('volume')
-const TRAILER_SPECS = [
-  ['Объём цистерны', `${volume.min}–${volume.max} м³`],
-  ['Оси', step('axles').options.join(' / ')],
-  ['Секции', `${step('sections').options[0]}–${step('sections').options.at(-1)}`],
-  ['Форма цистерны', 'круг / чемодан'],
-]
+const PPC_OPTIONS = EXTRAS.filter((x) => !x.startsWith('Термоизоляция'))
+const PPCN_OPTIONS = EXTRAS.filter(
+  (option) => option !== 'Узел выдачи топлива' && option !== 'Нижний налив / рекуперация',
+).map((option) =>
+  option.startsWith('Термоизоляция') ? 'Термоизоляция 100 мм (пенополиуретан)' : option,
+)
+const SECTION_OPTIONS = step('sections').options
 
 /** Фото лежат в public/photos/<модель>: cover.webp и пронумерованные 2.webp, 3.webp и т. д. */
-const PHOTO_COUNT = { ac: 6, atz: 8, acn: 3, akn: 6, acv: 3, acpt: 3, ppc: 6, ppcn: 9 }
+const PHOTO_COUNT = { ac: 6, acn: 3, akn: 4, acv: 3, acpt: 3, ppc: 6, ppcn: 9 }
 const photosOf = (id) => [
   `${id}/cover`,
   ...Array.from({ length: PHOTO_COUNT[id] - 1 }, (_, i) => `${id}/${i + 2}`),
 ]
 
-const trailer = (id, code, kind, options) => ({
-  id,
+const trailer = ({
+  family,
+  code,
+  kind,
+  volume,
+  photoFamily,
+  options,
+  badges,
+  axles = volume >= 32 ? '3 / 4' : '3',
+  sections = `${SECTION_OPTIONS[0]}–${SECTION_OPTIONS.at(-1)}`,
+  shape = 'круг / чемодан',
+  photo = `${photoFamily}/cover`,
+  gallery = photosOf(photoFamily).slice(1),
+  withVariants = true,
+}) => ({
+  id: `${family}-${volume}`,
   group: 'trailer',
   kind,
-  code,
-  badges: [DISCOUNT, DOPOG, ARSHIN],
+  code: `${code}-${volume}`,
+  family,
+  volume,
+  sections,
+  shape,
+  withVariants,
+  badges,
   options,
-  specs: TRAILER_SPECS,
-  photo: photosOf(id)[0],
-  gallery: photosOf(id).slice(1),
+  specs: [
+    ['Объём цистерны', `${volume} м³`],
+    ['Оси', axles],
+    ['Секции', sections],
+    ['Форма цистерны', shape],
+  ],
+  photo,
+  gallery,
 })
 
 export const MODELS = [
@@ -54,7 +77,7 @@ export const MODELS = [
     group: 'truck',
     kind: 'Автоцистерна для топлива',
     code: 'АЦ',
-    badges: [DOPOG, ARSHIN],
+    badges: [DOPOG],
     options: ['Алюминиевые крылья', 'Установка доп. оборудования под ваши задачи'],
     specs: TRUCK_SPECS('СВН-80А', '583 л/мин', '10–22 м³', '1–3'),
     photo: photosOf('ac')[0],
@@ -64,19 +87,19 @@ export const MODELS = [
     id: 'atz',
     group: 'truck',
     kind: 'Автотопливозаправщик',
-    code: 'АТЗ',
+    code: 'АТЗ-10',
     badges: [DOPOG, ARSHIN],
     options: ['Алюминиевые крылья', 'Установка доп. оборудования под ваши задачи'],
-    specs: TRUCK_SPECS('СВН-80А', '583 л/мин', '10–22 м³', '1–3'),
-    photo: photosOf('atz')[0],
-    gallery: photosOf('atz').slice(1),
+    specs: TRUCK_SPECS('СВН-80А', '583 л/мин', '10 м³', '1–3'),
+    photo: 'atz/cover',
+    gallery: ['atz/3', 'atz/5'],
   },
   {
     id: 'acn',
     group: 'truck',
     kind: 'Автоцистерна для нефти',
     code: 'АЦН',
-    badges: [DOPOG, ARSHIN],
+    badges: [DOPOG],
     options: [
       'Термоизоляция 100 мм (пенополиуретан)',
       'Утеплённый насосный отсек, подогрев',
@@ -91,10 +114,10 @@ export const MODELS = [
     id: 'akn',
     group: 'truck',
     kind: 'Автоцистерна вакуумная для сбора нефти',
-    code: 'АКН',
-    badges: [DOPOG, ARSHIN],
+    code: 'АКН-10',
+    badges: [DOPOG],
     options: ['Термоизоляция 100 мм (пенополиуретан)', 'Горловины до 2', 'Алюминиевые крылья'],
-    specs: TRUCK_SPECS('КО-505', '5167 л/мин', '10–15 м³'),
+    specs: TRUCK_SPECS('КО-505', '5167 л/мин', '10 м³'),
     photo: photosOf('akn')[0],
     gallery: photosOf('akn').slice(1),
   },
@@ -103,7 +126,7 @@ export const MODELS = [
     group: 'truck',
     kind: 'Автоцистерна для технической воды',
     code: 'АЦВ',
-    badges: [ARSHIN],
+    badges: [],
     options: [
       'Термоизоляция 100 мм (пенополиуретан)',
       'Утеплённый насосный отсек, подогрев',
@@ -118,31 +141,74 @@ export const MODELS = [
     id: 'acpt',
     group: 'truck',
     kind: 'Автоцистерна для питьевой воды',
-    code: 'АЦПТ',
-    badges: [
-      ARSHIN,
-      'Термоизоляция 100 мм (пенополиуретан)',
-      'Утеплённый насосный отсек, подогрев',
-    ],
+    code: 'АЦПТ-10',
+    badges: ['Термоизоляция 100 мм (пенополиуретан)', 'Утеплённый насосный отсек, подогрев'],
     options: ['Алюминиевые крылья', 'Установка доп. оборудования под ваши задачи'],
     specs: TRUCK_SPECS('1СВН-80АС', '583 л/мин', '10 м³'),
     photo: photosOf('acpt')[0],
     gallery: photosOf('acpt').slice(1),
   },
-  trailer(
-    'ppc',
-    'ППЦ',
-    'Полуприцеп-цистерна для светлых нефтепродуктов',
-    EXTRAS.filter((x) => !x.startsWith('Термоизоляция')),
+  ...[
+    {
+      volume: 24,
+      sections: '2',
+      shape: 'чемодан',
+      photo: 'ppc/4',
+      gallery: [],
+      withVariants: false,
+    },
+    { volume: 28, sections: '4', shape: 'круг', gallery: ['ppc/6'], withVariants: false },
+    {
+      volume: 30,
+      sections: '3',
+      shape: 'чемодан',
+      photo: 'ppc/2',
+      gallery: [],
+      withVariants: false,
+    },
+    { volume: 32 },
+  ].map((configuration) =>
+    trailer({
+      family: 'ppc',
+      code: 'ППЦ',
+      kind: 'Полуприцеп-цистерна для светлых нефтепродуктов',
+      photoFamily: 'ppc',
+      options: PPC_OPTIONS,
+      badges: [DISCOUNT, DOPOG, ARSHIN],
+      ...configuration,
+    }),
   ),
-  trailer(
-    'ppcn',
-    'ППЦН',
-    'Полуприцеп-цистерна для тёмных нефтепродуктов',
-    EXTRAS.filter((x) => x !== 'Узел выдачи топлива').map((x) =>
-      x.startsWith('Термоизоляция') ? 'Термоизоляция 100 мм (пенополиуретан)' : x,
-    ),
+  ...[
+    { volume: 18, axles: '2', shape: 'чемодан', photo: 'ppcn/3', gallery: [] },
+    { volume: 24, axles: '2', shape: 'чемодан', photo: 'ppcn/9', gallery: [] },
+    { volume: 28, shape: 'круг', photo: 'ppcn/5', gallery: [] },
+    { volume: 32, axles: '4', shape: 'круг', photo: 'ppcn/6', gallery: ['ppcn/cover'] },
+  ].map((configuration) =>
+    trailer({
+      family: 'ppcn',
+      code: 'ППЦН',
+      kind: 'Полуприцеп-цистерна для тёмных нефтепродуктов',
+      photoFamily: 'ppcn',
+      sections: '1',
+      withVariants: false,
+      options: PPCN_OPTIONS,
+      badges: [DISCOUNT, DOPOG],
+      ...configuration,
+    }),
   ),
+  trailer({
+    family: 'ppctv',
+    code: 'ППЦТ',
+    kind: 'Полуприцеп-цистерна для технической воды',
+    volume: 26,
+    photoFamily: 'ppctv',
+    sections: '1',
+    shape: 'чемодан',
+    withVariants: false,
+    gallery: [],
+    options: PPCN_OPTIONS,
+    badges: [],
+  }),
 ]
 
 /** Корень файлов: «/» на своём сайте, адрес хранилища при встраивании в Тильду. */

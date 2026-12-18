@@ -231,7 +231,7 @@
   box-shadow: none;
 }
 
-.model__block {
+.model__block:not([hidden]) {
   display: grid;
   gap: 14px;
 }
@@ -476,9 +476,17 @@
   position: sticky;
   bottom: 0;
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
   margin: 0 calc(-1 * clamp(18px, 2.6vw, 44px));
   padding: 14px clamp(18px, 2.6vw, 44px);
   background: var(--ink);
+}
+
+.model__price {
+  color: var(--white);
+  font-weight: 600;
 }
 
 .model__inner {

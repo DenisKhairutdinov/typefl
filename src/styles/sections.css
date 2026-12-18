@@ -49,22 +49,17 @@
 
 /* Быстрый переход к группам моделей */
 .products__jump {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   margin-top: 8px;
 }
 
-/* На широком экране пять кнопок в одну строку, ровные по ширине и высоте; подписи переносятся внутри кнопки */
-@media (width >= 1100px) {
-  .products__jump {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-
-  .products__jump .btn {
-    padding-inline: 12px;
-  }
+.products__jump .btn {
+  padding-inline: clamp(4px, 1vw, 12px);
+  font-size: clamp(0.7rem, 2.4vw, 0.8rem);
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .products__group {
@@ -121,6 +116,18 @@
   text-transform: uppercase;
 }
 
+.products__subheading {
+  margin: clamp(28px, 4vw, 56px) var(--gutter) 12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.8rem);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.group + .products__subheading {
+  margin-top: 0;
+}
+
 /* Кадр модели: фото слева, справа данные крупными квадратными блоками */
 .stage__frame {
   position: relative;
@@ -165,22 +172,6 @@
   pointer-events: none;
 }
 
-.stage__count {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 1;
-  padding: 8px 12px;
-  background: rgb(255 255 255 / 16%);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.stage__count span {
-  color: var(--line);
-}
-
 .stage__sheet {
   display: grid;
   gap: 18px;
@@ -209,6 +200,7 @@
 }
 
 .stage__code {
+  margin: 0;
   font-family: var(--font-display);
   font-size: clamp(3rem, 5.2vw, 5.6rem);
   font-weight: 300;
@@ -217,10 +209,19 @@
   white-space: nowrap;
 }
 
+.stage__price {
+  color: var(--white);
+  font-weight: 600;
+}
+
 .badges {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.badges:empty {
+  display: none;
 }
 
 .badge {
@@ -301,8 +302,7 @@
 
 /* Фото слева и данные справа только на широком экране: на планшете фото сверху, данные под ним */
 @media (width >= 1200px) {
-  /* Размеры правой колонки считаются от ширины карточки (cqw): колонка сжимается вместе с фото
-     и остаётся не выше него, под снимком нет пустого поля */
+  /* Размеры правой колонки считаются от ширины карточки (cqw). */
   .stage {
     container-type: inline-size;
   }
@@ -311,9 +311,13 @@
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   }
 
+  .stage__media {
+    align-self: stretch;
+  }
+
   .stage__sheet {
-    gap: clamp(5px, 0.85cqw, 20px);
-    padding: clamp(10px, 1.6cqw, 34px);
+    gap: clamp(5px, 0.65cqw, 14px);
+    padding: clamp(10px, 1.2cqw, 26px) clamp(10px, 1.6cqw, 34px);
   }
 
   .stage__cell {
@@ -403,7 +407,7 @@
   z-index: 30;
   display: none;
   gap: 1px;
-  width: 46px;
+  width: 64px;
   padding: 3px;
   background: rgb(26 26 24 / 78%);
   opacity: 0;
@@ -455,7 +459,7 @@
 
   /* Карточка идёт до края экрана, а навигатор лежит на её правом поле и не закрывает данные */
   .stage__sheet {
-    padding-right: calc(clamp(10px, 1.6cqw, 34px) + 44px);
+    padding-right: calc(clamp(10px, 1.6cqw, 34px) + 62px);
   }
 }
 
@@ -1216,27 +1220,32 @@
   transition: scale 0.4s var(--ease);
 }
 
-.thumb:hover {
+.thumb:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.thumb:not(.thumb--single):hover {
   filter: none;
   transform: translateY(-4px);
   box-shadow: 0 14px 24px -10px rgb(0 0 0 / 70%);
 }
 
-.thumb:hover img {
+.thumb:not(.thumb--single):hover img {
   scale: 1.08;
 }
 
-.thumb[aria-pressed='true'] {
+.thumb[aria-pressed='true'],
+.thumb--single {
   filter: none;
+}
+
+.thumb--single {
+  cursor: default;
 }
 
 .thumb[aria-pressed='true']::after {
   scale: 1;
-}
-
-.thumb:focus-visible {
-  outline: 1px solid var(--accent);
-  outline-offset: 2px;
 }
 
 /* Смена главного фото: быстрое проявление нового с лёгким сдвигом, без тяжёлых шторок.
@@ -1644,7 +1653,8 @@
   }
 
   .products__head,
-  .group {
+  .group,
+  .products__subheading {
     --ink: #1a1a18;
     --ink-2: #343432;
     --white: #fff;
@@ -1657,15 +1667,6 @@
     --rule-strong: #fff6;
 
     color: var(--white);
-  }
-
-  /* Быстрые ссылки по группам моделей: кнопки на всю ширину столбцом */
-  .products__jump {
-    flex-direction: column;
-  }
-
-  .products__jump .btn {
-    width: 100%;
   }
 }
 
@@ -1698,7 +1699,6 @@
   align-items: center;
   justify-content: space-between;
   padding: 14px 16px;
-  border: 1px solid var(--rule);
   background: var(--glass-strong);
   backdrop-filter: blur(18px) saturate(140%);
   box-shadow: var(--bar-shadow);

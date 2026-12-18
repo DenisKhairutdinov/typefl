@@ -68,7 +68,6 @@
               <li>Гарантия 12 месяцев</li>
               <li>В каталоге ГИСП</li>
               <li>Соответствие ДОПОГ</li>
-              <li>Поверка в АРШИН</li>
               <li>Спецификация до начала производства</li>
             </ul>
           </div>
@@ -111,8 +110,9 @@
             рабочий день.
           </p>
           <nav class="products__jump" aria-label="Быстрый переход по группам">
-            <a class="btn btn--line" href="#m-ppc">Полуприцепы для светлых нефтепродуктов</a>
-            <a class="btn btn--line" href="#m-ppcn">Полуприцепы для тёмных нефтепродуктов</a>
+            <a class="btn btn--line" href="#g-ppc">Полуприцепы для светлых нефтепродуктов</a>
+            <a class="btn btn--line" href="#g-ppcn">Полуприцепы для тёмных нефтепродуктов</a>
+            <a class="btn btn--line" href="#g-ppctv">Полуприцеп для технической воды</a>
             <a class="btn btn--line" href="#m-acpt">Автоцистерна для питьевой воды</a>
             <a class="btn btn--line" href="#m-atz">Автотопливозаправщики</a>
             <a class="btn btn--line" href="#m-akn">Вакуумные автоцистерны для сбора нефти</a>
@@ -122,26 +122,80 @@
           <a
             class="rail__link"
             href="#m-ppc"
-            data-rail="ppc"
-            aria-label="Полуприцеп-цистерна для светлых нефтепродуктов"
-            ><span class="rail__code">ППЦ</span></a
+            data-rail="ppc-24"
+            aria-label="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-24"
+            ><span class="rail__code">ППЦ-24</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppc-28"
+            data-rail="ppc-28"
+            aria-label="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-28"
+            ><span class="rail__code">ППЦ-28</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppc-30"
+            data-rail="ppc-30"
+            aria-label="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-30"
+            ><span class="rail__code">ППЦ-30</span></a
+          >
+          <a
+            hidden
+            class="rail__link"
+            href="#m-ppc-32"
+            data-rail="ppc-32"
+            aria-label="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-32"
+            ><span class="rail__code">ППЦ-32</span></a
           >
           <a
             class="rail__link"
             href="#m-ppcn"
-            data-rail="ppcn"
-            aria-label="Полуприцеп-цистерна для тёмных нефтепродуктов"
-            ><span class="rail__code">ППЦН</span></a
+            data-rail="ppcn-18"
+            aria-label="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-18"
+            ><span class="rail__code">ППЦН-18</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppcn-24"
+            data-rail="ppcn-24"
+            aria-label="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-24"
+            ><span class="rail__code">ППЦН-24</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppcn-28"
+            data-rail="ppcn-28"
+            aria-label="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-28"
+            ><span class="rail__code">ППЦН-28</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppcn-32"
+            data-rail="ppcn-32"
+            aria-label="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-32"
+            ><span class="rail__code">ППЦН-32</span></a
+          >
+          <a
+            class="rail__link"
+            href="#m-ppctv-26"
+            data-rail="ppctv-26"
+            aria-label="Полуприцеп-цистерна для технической воды ППЦТ-26"
+            ><span class="rail__code">ППЦТ-26</span></a
           >
           <a
             class="rail__link"
             href="#m-acpt"
             data-rail="acpt"
-            aria-label="Автоцистерна для питьевой воды"
-            ><span class="rail__code">АЦПТ</span></a
+            aria-label="Автоцистерна для питьевой воды АЦПТ-10"
+            ><span class="rail__code">АЦПТ-10</span></a
           >
-          <a class="rail__link" href="#m-atz" data-rail="atz" aria-label="Автотопливозаправщик"
-            ><span class="rail__code">АТЗ</span></a
+          <a
+            class="rail__link"
+            href="#m-atz"
+            data-rail="atz"
+            aria-label="Автотопливозаправщик АТЗ-10"
+            ><span class="rail__code">АТЗ-10</span></a
           >
           <a
             hidden
@@ -155,8 +209,8 @@
             class="rail__link"
             href="#m-akn"
             data-rail="akn"
-            aria-label="Автоцистерна вакуумная для сбора нефти"
-            ><span class="rail__code">АКН</span></a
+            aria-label="Автоцистерна вакуумная для сбора нефти АКН-10"
+            ><span class="rail__code">АКН-10</span></a
           >
           <a
             hidden
@@ -170,7 +224,116 @@
         <div class="products__list" data-models>
           <div class="products__group" id="g-trailer" data-group-box="trailer">
             <h3 class="group" data-reveal><span>Полуприцепы-цистерны</span></h3>
-            <article class="stage" id="m-ppc" data-model-card="ppc" data-group="trailer" data-stage>
+            <h4 class="products__subheading" id="g-ppc">Для светлых нефтепродуктов</h4>
+            <article
+              class="stage"
+              id="m-ppc"
+              data-model-card="ppc-24"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/4.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/4-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/4-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/4.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-24"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/thumbs/4.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для светлых нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦ-24</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                      <li class="badge">Сертификат поверки в АРШИН</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>24 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>2</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>чемодан</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Узел выдачи топлива</li>
+                      <li>Нижний налив / рекуперация</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-24"
+                      data-title="Получить КП: Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-24"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppc-24">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppc-28"
+              data-model-card="ppc-28"
+              data-group="trailer"
+              data-stage
+            >
               <div class="stage__frame" data-stage-frame>
                 <div class="stage__media" data-stage-media>
                   <div class="stage__view">
@@ -183,14 +346,244 @@
                         https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/cover.webp      2400w
                       "
                       sizes="(min-width: 1200px) 58vw, 100vw"
-                      alt="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ"
+                      alt="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-28"
                       width="1680"
                       height="1260"
                       loading="lazy"
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">1<span>/5</span></p>
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li>
+                      <button
+                        class="thumb"
+                        type="button"
+                        data-stage-thumb="ppc/cover"
+                        aria-pressed="true"
+                        aria-label="Фото 1 из 2"
+                      >
+                        <img
+                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/thumbs/cover.webp"
+                          alt=""
+                          width="160"
+                          height="120"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="thumb"
+                        type="button"
+                        data-stage-thumb="ppc/6"
+                        aria-pressed="false"
+                        aria-label="Фото 2 из 2"
+                      >
+                        <img
+                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/thumbs/6.webp"
+                          alt=""
+                          width="160"
+                          height="120"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для светлых нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦ-28</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                      <li class="badge">Сертификат поверки в АРШИН</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>28 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>4</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>круг</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Узел выдачи топлива</li>
+                      <li>Нижний налив / рекуперация</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-28"
+                      data-title="Получить КП: Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-28"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppc-28">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppc-30"
+              data-model-card="ppc-30"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/2.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/2-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/2-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/2.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-30"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/thumbs/2.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для светлых нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦ-30</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                      <li class="badge">Сертификат поверки в АРШИН</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>30 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>чемодан</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Узел выдачи топлива</li>
+                      <li>Нижний налив / рекуперация</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-30"
+                      data-title="Получить КП: Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-30"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppc-30">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppc-32"
+              data-model-card="ppc-32"
+              data-group="trailer"
+              data-stage
+              hidden
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/cover.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/cover-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/cover-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppc/cover.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-32"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -306,7 +699,8 @@
                 <div class="stage__sheet" data-stage-panel>
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Полуприцеп-цистерна для светлых нефтепродуктов</p>
-                    <h3 class="stage__code">ППЦ</h3>
+                    <h5 class="stage__code">ППЦ-32</h5>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Скидка до 3% до 31 декабря</li>
                       <li class="badge">Соответствие ДОПОГ</li>
@@ -318,11 +712,11 @@
                     <dl class="specs">
                       <div class="specs__row">
                         <dt>Объём цистерны</dt>
-                        <dd>16–40 м³</dd>
+                        <dd>32 м³</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Оси</dt>
-                        <dd>2 / 3 / 4</dd>
+                        <dd>3 / 4</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Секции</dt>
@@ -352,22 +746,23 @@
                       type="button"
                       data-open="kp"
                       data-place="products"
-                      data-model="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ"
-                      data-title="Получить КП: Полуприцеп-цистерна для светлых нефтепродуктов ППЦ"
+                      data-model="Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-32"
+                      data-title="Получить КП: Полуприцеп-цистерна для светлых нефтепродуктов ППЦ-32"
                     >
                       Получить КП
                     </button>
-                    <button class="btn btn--line btn--big" type="button" data-model-open="ppc">
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppc-32">
                       Подробнее
                     </button>
                   </div>
                 </div>
               </div>
             </article>
+            <h4 class="products__subheading" id="g-ppcn">Для тёмных нефтепродуктов</h4>
             <article
               class="stage"
               id="m-ppcn"
-              data-model-card="ppcn"
+              data-model-card="ppcn-18"
               data-group="trailer"
               data-stage
             >
@@ -376,120 +771,329 @@
                   <div class="stage__view">
                     <img
                       class="stage__photo"
-                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/cover.webp"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/3.webp"
                       srcset="
-                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/cover-640.webp   640w,
-                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/cover-1200.webp 1200w,
-                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/cover.webp      2400w
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/3-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/3-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/3.webp      2400w
                       "
                       sizes="(min-width: 1200px) 58vw, 100vw"
-                      alt="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН"
+                      alt="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-18"
                       width="1680"
                       height="1260"
                       loading="lazy"
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">2<span>/5</span></p>
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/3.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для тёмных нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦН-18</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>18 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>2</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>1</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>чемодан</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Термоизоляция 100 мм (пенополиуретан)</li>
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-18"
+                      data-title="Получить КП: Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-18"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppcn-18">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppcn-24"
+              data-model-card="ppcn-24"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/9.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/9-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/9-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/9.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-24"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/9.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для тёмных нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦН-24</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>24 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>2</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>1</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>чемодан</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Термоизоляция 100 мм (пенополиуретан)</li>
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-24"
+                      data-title="Получить КП: Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-24"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppcn-24">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppcn-28"
+              data-model-card="ppcn-28"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/5.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/5-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/5-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/5.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-28"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/5.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для тёмных нефтепродуктов</p>
+                    <h5 class="stage__code">ППЦН-28</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                    <ul class="badges">
+                      <li class="badge">Скидка до 3% до 31 декабря</li>
+                      <li class="badge">Соответствие ДОПОГ</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>28 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>1</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>круг</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Термоизоляция 100 мм (пенополиуретан)</li>
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-28"
+                      data-title="Получить КП: Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-28"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppcn-28">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="stage"
+              id="m-ppcn-32"
+              data-model-card="ppcn-32"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/6.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/6-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/6-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/6.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-32"
+                      width="1680"
+                      height="1260"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
                       <button
                         class="thumb"
                         type="button"
-                        data-stage-thumb="ppcn/cover"
-                        aria-pressed="true"
-                        aria-label="Фото 1 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/cover.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/2"
-                        aria-pressed="false"
-                        aria-label="Фото 2 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/2.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/3"
-                        aria-pressed="false"
-                        aria-label="Фото 3 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/3.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/4"
-                        aria-pressed="false"
-                        aria-label="Фото 4 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/4.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/5"
-                        aria-pressed="false"
-                        aria-label="Фото 5 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/5.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
                         data-stage-thumb="ppcn/6"
-                        aria-pressed="false"
-                        aria-label="Фото 6 из 9"
+                        aria-pressed="true"
+                        aria-label="Фото 1 из 2"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/6.webp"
@@ -505,48 +1109,12 @@
                       <button
                         class="thumb"
                         type="button"
-                        data-stage-thumb="ppcn/7"
+                        data-stage-thumb="ppcn/cover"
                         aria-pressed="false"
-                        aria-label="Фото 7 из 9"
+                        aria-label="Фото 2 из 2"
                       >
                         <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/7.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/8"
-                        aria-pressed="false"
-                        aria-label="Фото 8 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/8.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="ppcn/9"
-                        aria-pressed="false"
-                        aria-label="Фото 9 из 9"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/9.webp"
+                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppcn/thumbs/cover.webp"
                           alt=""
                           width="160"
                           height="120"
@@ -560,11 +1128,11 @@
                 <div class="stage__sheet" data-stage-panel>
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Полуприцеп-цистерна для тёмных нефтепродуктов</p>
-                    <h3 class="stage__code">ППЦН</h3>
+                    <h5 class="stage__code">ППЦН-32</h5>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Скидка до 3% до 31 декабря</li>
                       <li class="badge">Соответствие ДОПОГ</li>
-                      <li class="badge">Сертификат поверки в АРШИН</li>
                     </ul>
                   </div>
                   <div class="stage__cell">
@@ -572,19 +1140,19 @@
                     <dl class="specs">
                       <div class="specs__row">
                         <dt>Объём цистерны</dt>
-                        <dd>16–40 м³</dd>
+                        <dd>32 м³</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Оси</dt>
-                        <dd>2 / 3 / 4</dd>
+                        <dd>4</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Секции</dt>
-                        <dd>1–4</dd>
+                        <dd>1</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Форма цистерны</dt>
-                        <dd>круг / чемодан</dd>
+                        <dd>круг</dd>
                       </div>
                     </dl>
                   </div>
@@ -595,7 +1163,6 @@
                       <li>Насосная установка</li>
                       <li>Мотопомпа</li>
                       <li>Электроподогрев сливного люка</li>
-                      <li>Нижний налив / рекуперация</li>
                       <li>Подъёмные оси</li>
                       <li>Антикоррозийная обработка</li>
                     </ul>
@@ -606,12 +1173,109 @@
                       type="button"
                       data-open="kp"
                       data-place="products"
-                      data-model="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН"
-                      data-title="Получить КП: Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН"
+                      data-model="Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-32"
+                      data-title="Получить КП: Полуприцеп-цистерна для тёмных нефтепродуктов ППЦН-32"
                     >
                       Получить КП
                     </button>
-                    <button class="btn btn--line btn--big" type="button" data-model-open="ppcn">
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppcn-32">
+                      Подробнее
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <h4 class="products__subheading" id="g-ppctv">Для технической воды</h4>
+            <article
+              class="stage"
+              id="m-ppctv-26"
+              data-model-card="ppctv-26"
+              data-group="trailer"
+              data-stage
+            >
+              <div class="stage__frame" data-stage-frame>
+                <div class="stage__media" data-stage-media>
+                  <div class="stage__view">
+                    <img
+                      class="stage__photo"
+                      src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppctv/cover.webp"
+                      srcset="
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppctv/cover-640.webp   640w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppctv/cover-1200.webp 1200w,
+                        https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppctv/cover.webp      2400w
+                      "
+                      sizes="(min-width: 1200px) 58vw, 100vw"
+                      alt="Полуприцеп-цистерна для технической воды ППЦТ-26"
+                      width="2400"
+                      height="1600"
+                      loading="lazy"
+                      decoding="async"
+                      data-stage-photo
+                    />
+                  </div>
+                  <ul class="stage__thumbs" aria-label="Фото модели">
+                    <li class="thumb thumb--single">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/ppctv/thumbs/cover.webp"
+                        alt=""
+                        width="160"
+                        height="120"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="stage__sheet" data-stage-panel>
+                  <div class="stage__cell stage__cell--name" data-stage-code>
+                    <p class="stage__kind">Полуприцеп-цистерна для технической воды</p>
+                    <h5 class="stage__code">ППЦТ-26</h5>
+                    <p class="stage__price">Цена по запросу</p>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Характеристики</p>
+                    <dl class="specs">
+                      <div class="specs__row">
+                        <dt>Объём цистерны</dt>
+                        <dd>26 м³</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Оси</dt>
+                        <dd>3</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Секции</dt>
+                        <dd>1</dd>
+                      </div>
+                      <div class="specs__row">
+                        <dt>Форма цистерны</dt>
+                        <dd>чемодан</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="stage__cell">
+                    <p class="stage__label">Опции</p>
+                    <ul class="stage__options">
+                      <li>Термоизоляция 100 мм (пенополиуретан)</li>
+                      <li>Насосная установка</li>
+                      <li>Мотопомпа</li>
+                      <li>Электроподогрев сливного люка</li>
+                      <li>Подъёмные оси</li>
+                      <li>Антикоррозийная обработка</li>
+                    </ul>
+                  </div>
+                  <div class="stage__cell stage__cell--act">
+                    <button
+                      class="btn btn--primary btn--big"
+                      type="button"
+                      data-open="kp"
+                      data-place="products"
+                      data-model="Полуприцеп-цистерна для технической воды ППЦТ-26"
+                      data-title="Получить КП: Полуприцеп-цистерна для технической воды ППЦТ-26"
+                    >
+                      Получить КП
+                    </button>
+                    <button class="btn btn--line btn--big" type="button" data-model-open="ppctv-26">
                       Подробнее
                     </button>
                   </div>
@@ -643,14 +1307,13 @@
                         https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/acpt/cover.webp      1536w
                       "
                       sizes="(min-width: 1200px) 58vw, 100vw"
-                      alt="Автоцистерна для питьевой воды АЦПТ"
+                      alt="Автоцистерна для питьевой воды АЦПТ-10"
                       width="1536"
                       height="1024"
                       loading="lazy"
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">3<span>/5</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -713,8 +1376,8 @@
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автоцистерна для питьевой воды</p>
                     <h3 class="stage__code">АЦПТ-10</h3>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
-                      <li class="badge">Сертификат поверки в АРШИН</li>
                       <li class="badge">Термоизоляция 100 мм (пенополиуретан)</li>
                       <li class="badge">Утеплённый насосный отсек, подогрев</li>
                     </ul>
@@ -753,8 +1416,8 @@
                       type="button"
                       data-open="kp"
                       data-place="products"
-                      data-model="Автоцистерна для питьевой воды АЦПТ"
-                      data-title="Получить КП: Автоцистерна для питьевой воды АЦПТ"
+                      data-model="Автоцистерна для питьевой воды АЦПТ-10"
+                      data-title="Получить КП: Автоцистерна для питьевой воды АЦПТ-10"
                     >
                       Получить КП
                     </button>
@@ -778,14 +1441,13 @@
                         https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/cover.webp      2400w
                       "
                       sizes="(min-width: 1200px) 58vw, 100vw"
-                      alt="Автотопливозаправщик АТЗ"
+                      alt="Автотопливозаправщик АТЗ-10"
                       width="1680"
                       height="1260"
                       loading="lazy"
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">4<span>/5</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -794,7 +1456,7 @@
                         type="button"
                         data-stage-thumb="atz/cover"
                         aria-pressed="true"
-                        aria-label="Фото 1 из 8"
+                        aria-label="Фото 1 из 3"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/cover.webp"
@@ -810,27 +1472,9 @@
                       <button
                         class="thumb"
                         type="button"
-                        data-stage-thumb="atz/2"
-                        aria-pressed="false"
-                        aria-label="Фото 2 из 8"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/2.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
                         data-stage-thumb="atz/3"
                         aria-pressed="false"
-                        aria-label="Фото 3 из 8"
+                        aria-label="Фото 2 из 3"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/3.webp"
@@ -846,84 +1490,12 @@
                       <button
                         class="thumb"
                         type="button"
-                        data-stage-thumb="atz/4"
-                        aria-pressed="false"
-                        aria-label="Фото 4 из 8"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/4.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
                         data-stage-thumb="atz/5"
                         aria-pressed="false"
-                        aria-label="Фото 5 из 8"
+                        aria-label="Фото 3 из 3"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/5.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="atz/6"
-                        aria-pressed="false"
-                        aria-label="Фото 6 из 8"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/6.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="atz/7"
-                        aria-pressed="false"
-                        aria-label="Фото 7 из 8"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/7.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="atz/8"
-                        aria-pressed="false"
-                        aria-label="Фото 8 из 8"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/atz/thumbs/8.webp"
                           alt=""
                           width="160"
                           height="120"
@@ -937,7 +1509,8 @@
                 <div class="stage__sheet" data-stage-panel>
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автотопливозаправщик</p>
-                    <h3 class="stage__code">АТЗ</h3>
+                    <h3 class="stage__code">АТЗ-10</h3>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Соответствие ДОПОГ</li>
                       <li class="badge">Сертификат поверки в АРШИН</li>
@@ -948,7 +1521,7 @@
                     <dl class="specs">
                       <div class="specs__row">
                         <dt>Объём цистерны</dt>
-                        <dd>10–22 м³</dd>
+                        <dd>10 м³</dd>
                       </div>
                       <div class="specs__row">
                         <dt>Секции</dt>
@@ -981,8 +1554,8 @@
                       type="button"
                       data-open="kp"
                       data-place="products"
-                      data-model="Автотопливозаправщик АТЗ"
-                      data-title="Получить КП: Автотопливозаправщик АТЗ"
+                      data-model="Автотопливозаправщик АТЗ-10"
+                      data-title="Получить КП: Автотопливозаправщик АТЗ-10"
                     >
                       Получить КП
                     </button>
@@ -1020,7 +1593,6 @@
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">5<span>/5</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -1137,9 +1709,9 @@
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автоцистерна для топлива</p>
                     <h3 class="stage__code">АЦ</h3>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Соответствие ДОПОГ</li>
-                      <li class="badge">Сертификат поверки в АРШИН</li>
                     </ul>
                   </div>
                   <div class="stage__cell">
@@ -1219,7 +1791,6 @@
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">3<span>/8</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -1282,9 +1853,9 @@
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автоцистерна для нефти</p>
                     <h3 class="stage__code">АЦН</h3>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Соответствие ДОПОГ</li>
-                      <li class="badge">Сертификат поверки в АРШИН</li>
                     </ul>
                   </div>
                   <div class="stage__cell">
@@ -1352,14 +1923,13 @@
                         https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/cover.webp      2400w
                       "
                       sizes="(min-width: 1200px) 58vw, 100vw"
-                      alt="Автоцистерна вакуумная для сбора нефти АКН"
+                      alt="Автоцистерна вакуумная для сбора нефти АКН-10"
                       width="1680"
                       height="1260"
                       loading="lazy"
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">5<span>/5</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -1368,7 +1938,7 @@
                         type="button"
                         data-stage-thumb="akn/cover"
                         aria-pressed="true"
-                        aria-label="Фото 1 из 6"
+                        aria-label="Фото 1 из 4"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/cover.webp"
@@ -1386,7 +1956,7 @@
                         type="button"
                         data-stage-thumb="akn/2"
                         aria-pressed="false"
-                        aria-label="Фото 2 из 6"
+                        aria-label="Фото 2 из 4"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/2.webp"
@@ -1404,7 +1974,7 @@
                         type="button"
                         data-stage-thumb="akn/3"
                         aria-pressed="false"
-                        aria-label="Фото 3 из 6"
+                        aria-label="Фото 3 из 4"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/3.webp"
@@ -1422,46 +1992,10 @@
                         type="button"
                         data-stage-thumb="akn/4"
                         aria-pressed="false"
-                        aria-label="Фото 4 из 6"
+                        aria-label="Фото 4 из 4"
                       >
                         <img
                           src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/4.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="akn/5"
-                        aria-pressed="false"
-                        aria-label="Фото 5 из 6"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/5.webp"
-                          alt=""
-                          width="160"
-                          height="120"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        class="thumb"
-                        type="button"
-                        data-stage-thumb="akn/6"
-                        aria-pressed="false"
-                        aria-label="Фото 6 из 6"
-                      >
-                        <img
-                          src="https://cdn.jsdelivr.net/gh/DenisKhairutdinov/typefl@dad181a169336c749e81744a20d50acc40a78d43/photos/akn/thumbs/6.webp"
                           alt=""
                           width="160"
                           height="120"
@@ -1475,10 +2009,10 @@
                 <div class="stage__sheet" data-stage-panel>
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автоцистерна вакуумная для сбора нефти</p>
-                    <h3 class="stage__code">АКН</h3>
+                    <h3 class="stage__code">АКН-10</h3>
+                    <p class="stage__price">Цена по запросу</p>
                     <ul class="badges">
                       <li class="badge">Соответствие ДОПОГ</li>
-                      <li class="badge">Сертификат поверки в АРШИН</li>
                     </ul>
                   </div>
                   <div class="stage__cell">
@@ -1486,7 +2020,7 @@
                     <dl class="specs">
                       <div class="specs__row">
                         <dt>Объём цистерны</dt>
-                        <dd>10–15 м³</dd>
+                        <dd>10 м³</dd>
                       </div>
                       <div class="specs__row specs__row--wide">
                         <dt>Шасси</dt>
@@ -1516,8 +2050,8 @@
                       type="button"
                       data-open="kp"
                       data-place="products"
-                      data-model="Автоцистерна вакуумная для сбора нефти АКН"
-                      data-title="Получить КП: Автоцистерна вакуумная для сбора нефти АКН"
+                      data-model="Автоцистерна вакуумная для сбора нефти АКН-10"
+                      data-title="Получить КП: Автоцистерна вакуумная для сбора нефти АКН-10"
                     >
                       Получить КП
                     </button>
@@ -1555,7 +2089,6 @@
                       decoding="async"
                       data-stage-photo
                     />
-                    <p class="stage__count" aria-hidden="true">5<span>/8</span></p>
                   </div>
                   <ul class="stage__thumbs" aria-label="Фото модели">
                     <li>
@@ -1618,9 +2151,7 @@
                   <div class="stage__cell stage__cell--name" data-stage-code>
                     <p class="stage__kind">Автоцистерна для технической воды</p>
                     <h3 class="stage__code">АЦВ</h3>
-                    <ul class="badges">
-                      <li class="badge">Сертификат поверки в АРШИН</li>
-                    </ul>
+                    <p class="stage__price">Цена по запросу</p>
                   </div>
                   <div class="stage__cell">
                     <p class="stage__label">Характеристики</p>
@@ -1803,10 +2334,10 @@
               </p>
             </li>
             <li class="adv" data-reveal>
-              <h3 class="adv__t">Поверка и комплект ADR в поставке</h3>
+              <h3 class="adv__t">Документы и комплект ADR</h3>
               <p class="adv__d">
-                Сертификат поверки в АРШИН и комплект ADR для моделей с ДОПОГ входят в поставку, их
-                не нужно оформлять самим.
+                Для ППЦ под светлые нефтепродукты и АТЗ-10 в поставку входит сертификат поверки в
+                АРШИН. Модели с ДОПОГ поставляются с комплектом ADR.
               </p>
             </li>
           </ul>
@@ -1907,7 +2438,7 @@
             <p class="label">Контакты</p>
             <h2 class="title" data-split>Получите КП с ценой за 1 рабочий день</h2>
             <p class="lead">
-              Цистерна под вашу задачу, комплект ADR и поверка в поставке, гарантия 12 месяцев,
+              Цистерна под вашу задачу, комплект ADR для моделей с ДОПОГ, гарантия 12 месяцев,
               спецификация согласуется до начала производства. Доставка по всей России или самовывоз
               с завода.
             </p>

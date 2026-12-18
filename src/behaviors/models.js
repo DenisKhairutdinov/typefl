@@ -1,6 +1,6 @@
 import Lenis from 'lenis'
 
-import { DETAILS } from '../data/model-details.js'
+import { modelDetails } from '../data/model-details.js'
 import { CARD_SIZES, MODELS, photoSrcset, photoUrl, thumbUrl } from '../data/models.js'
 import { reducedMotion } from '../lib/dom.js'
 import { track } from '../lib/track.js'
@@ -373,9 +373,9 @@ export function initModels(root) {
       delta,
     )
   }
-  addArrows(main.parentElement, stepPhoto)
   addSwipe(main.parentElement, stepPhoto)
   dialog.addEventListener('keydown', (event) => {
+    if (thumbs.children.length < 2) return
     if (event.target.closest('input, textarea, select')) return
     if (event.key === 'ArrowRight') stepPhoto(1)
     else if (event.key === 'ArrowLeft') stepPhoto(-1)
@@ -404,31 +404,37 @@ export function initModels(root) {
       }),
     )
 
-    renderDetails(DETAILS[model.id])
+    renderDetails(modelDetails(model))
 
     const photos = [model.photo, ...(model.gallery ?? [])]
+    const hasGallery = photos.length > 1
     thumbs.replaceChildren(
-      ...(photos.length > 1
-        ? photos.map((name, i) => {
-            const item = document.createElement('li')
-            const btn = document.createElement('button')
-            btn.type = 'button'
-            btn.className = 'thumb'
-            btn.dataset.photo = name
-            btn.setAttribute('aria-label', `Фото ${i + 1} из ${photos.length}`)
-            const img = document.createElement('img')
-            img.src = thumbUrl(name)
-            img.alt = ''
-            img.width = 160
-            img.height = 120
-            btn.append(img)
-            item.append(btn)
-            return item
-          })
-        : []),
+      ...photos.map((name, i) => {
+        const item = document.createElement('li')
+        const img = document.createElement('img')
+        img.src = thumbUrl(name)
+        img.alt = ''
+        img.width = 160
+        img.height = 120
+        if (hasGallery) {
+          const btn = document.createElement('button')
+          btn.type = 'button'
+          btn.className = 'thumb'
+          btn.dataset.photo = name
+          btn.setAttribute('aria-label', `Фото ${i + 1} из ${photos.length}`)
+          btn.append(img)
+          item.append(btn)
+        } else {
+          item.className = 'thumb thumb--single'
+          item.append(img)
+        }
+        return item
+      }),
     )
+    if (hasGallery) addArrows(main.parentElement, stepPhoto)
+    else main.parentElement.querySelectorAll('.arrow').forEach((arrow) => arrow.remove())
     showPhoto(model.photo, title, undefined, true)
-    preloadPhotos([model.photo, ...(model.gallery ?? [])], main.dataset.sizes ?? CARD_SIZES, 0)
+    preloadPhotos(photos, main.dataset.sizes ?? CARD_SIZES, 0)
 
     const kp = $('kp')
     // В заявку уходит полное название модели, а не одна аббревиатура
